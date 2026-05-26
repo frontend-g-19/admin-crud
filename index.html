@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="uz">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- ICON -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    />
+
+    <link rel="shortcut icon" href="/favicon.png" />
+
+    <link rel="stylesheet" href="style.css" />
+
+    <title>Employee CRUD App</title>
+  </head>
+
+  <body>
+    <div class="container">
+      <div class="top">
+        <h1 class="title">Employee CRUD System</h1>
+
+        <button class="theme-btn" id="themeBtn">
+          <i class="fa-solid fa-moon"></i>
+          Toggle Theme
+        </button>
+      </div>
+
+      <!-- FORM -->
+
+      <div class="form-card">
+        <div class="form-grid">
+          <input type="text" id="firstName" placeholder="Ism" />
+
+          <input type="text" id="lastName" placeholder="Familiya" />
+
+          <input type="date" id="birthDate" />
+
+          <input type="number" id="age" placeholder="Yosh" readonly />
+
+          <input type="text" id="job" placeholder="Kasb / Yo'nalish" />
+
+          <!-- PHONE -->
+
+          <div class="phone-box">
+            <span class="phone-prefix">+998</span>
+
+            <input type="number" id="phone" placeholder="90 123 45 67" />
+          </div>
+
+          <!-- IMAGE UPLOAD -->
+
+          <div class="upload-box">
+            <input type="file" id="imageUpload" accept="image/*" hidden />
+
+            <label for="imageUpload" class="upload-label">
+              <img id="previewImage" src="" alt="" />
+
+              <div class="upload-content" id="uploadContent">
+                <i class="fa-regular fa-image"></i>
+
+                <span>Upload Image</span>
+              </div>
+            </label>
+          </div>
+
+          <textarea id="description" placeholder="Description..."></textarea>
+        </div>
+
+        <button class="submit-btn" id="submitBtn">Add Employee</button>
+      </div>
+
+      <!-- EMPLOYEES -->
+
+      <div class="employees" id="employees"></div>
+    </div>
+
+    <!-- MODAL -->
+
+    <div class="modal" id="modal">
+      <div class="modal-content">
+        <span class="close" id="closeModal">&times;</span>
+
+        <img id="modalImage" src="" alt="" />
+
+        <h2 id="modalName"></h2>
+
+        <p><b>Kasbi:</b> <span id="modalJob"></span></p>
+
+        <p><b>Yoshi:</b> <span id="modalAge"></span></p>
+
+        <p><b>Tug'ilgan sana:</b> <span id="modalBirth"></span></p>
+
+        <p><b>Telefon:</b> <span id="modalPhone"></span></p>
+
+        <p id="modalDesc"></p>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
